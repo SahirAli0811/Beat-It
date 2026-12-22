@@ -30,7 +30,7 @@ file.onchange = () => {
     if (!file.files.length) return;
     const selectedFile = file.files[0];
     audio.src = URL.createObjectURL(selectedFile);
-    statusEl.textContent = `Loaded: ${selectedFile.name} — press play!`;
+    statusEl.textContent = `Loaded: ${selectedFile.name} - press play!`;
     audio.play().catch(() => { });
 }
 
