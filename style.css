@@ -28,7 +28,7 @@ h1 {
 .canvas-wrap {
     position: relative;
     width: 100%;
-    max-width: 960;
+    max-width: 960px;
     border-radius: 16px;
     overflow: hidden;
     border: 1px solid rgba(255, 255, 255, 0.12);

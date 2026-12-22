@@ -3,10 +3,11 @@
 const file = document.getElementById("file");
 const audio = document.getElementById("audio");
 const canvas = document.getElementById("canvas");
-const ctx = canvas.getContent("2d");
+const ctx = canvas.getContext("2d");
 const modeSelect = document.getElementById("mode");
 const fftSelect = document.getElementById("fftSize");
 const smoothingSlider = document.getElementById("smoothing");
+const smoothingVal = document.getElementById("smoothingVal");
 const hueSlider = document.getElementById("hueShift");
 const statusEl = document.getElementById("status");
 
@@ -16,7 +17,7 @@ let freqData;
 let timeData;
 let animationId;
 
-const particle = Array.from({ length: 65 }, () => ({
+const particles = Array.from({ length: 65 }, () => ({
     x: Math.random() * canvas.width,
     y: Math.random() * canvas.height,
     vx: (Math.random() - 0.5) * 1.6,
