@@ -1,0 +1,65 @@
+<html>
+
+</html>
+
+<head>
+    <title>Beat - It</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Beat - It</h1>
+
+    <div class="canvas-wrap">
+        <canvas id="canvas" width="960" height="420"></canvas>
+    </div>
+
+    <div class="controls-panel">
+        <div class="row">
+            <input type="file" id="file" accept="audio/*">
+            <audio id="audio" controls></audio>
+        </div>
+
+        <div class="row">
+            <div class="control-group">
+                <label for="mode">Mode:</label>
+                <select id="mode">
+                    <option value="bars">Rainbow Bars</option>
+                    <option value="mirrored">Mirrored Bars</option>
+                    <option value="circle">Circular Pulse</option>
+                    <option value="waveform">Waveform</option>
+                    <option value="particles">Particles + Bars</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <label for="fftSize">FFT Size:</label>
+                <select id="fftSize">
+                    <option value="64">64 (32 bars)</option>
+                    <option value="128" selected>128 (64 bars)</option>
+                    <option value="256">256 (128 bars)</option>
+                    <option value="512">512 (256 bars)</option>
+                    <option value="1024">1024 (512 bars)</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <label for="smoothing">Smoothing:</label>
+                <input type="range" id="smoothing" min="0" max="0.95" step="0.05" value="0.75"> <!--- Taken from website --->
+                <span id="smoothingVal">0.75</span>
+            </div>
+
+            <div class="control-group">
+                <label for="hueShift">Hue:</label>
+                <input type="range" id="hueShift" min="0" max="360" step="1" value="0">
+            </div>
+        </div>
+    </div>
+
+    <div class="status" id="status">Upload any audio file (MP3, WAV, OGG, etc.) and press play!</div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

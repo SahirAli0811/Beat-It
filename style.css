@@ -1,0 +1,109 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at top, #181828, #0b0b12 70%);
+    color: #f4f4f8;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    gap: 18px;
+}
+
+h1 {
+    font-size: 1.8rem;
+    letter-spacing: 0.5px;
+    background: linear-gradient(90deg, #ff5f6d, #ffc371, #38ef7d, #4facfe, #a18cd1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.canvas-wrap {
+    position: relative;
+    width: 100%;
+    max-width: 960;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+    background: #07070c;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: 420px;
+}
+
+.controls-panel {
+    width: 100%;
+    max-width: 960px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 14px;
+    padding: 16px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    backdrop-filter: blur(8px);
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+}
+
+input[type="file"] {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 8px 12px;
+    border-radius: 8px;
+    color: #ddd;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+audio {
+    flex: 1;
+    min-width: 240px;
+    height: 38px;
+    border-radius: 8px;
+}
+
+.control-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.88rem;
+    color: #cbd5e1;
+}
+
+select,
+input[type="range"] {
+    accent-color: #7c5cff;
+    cursor: pointer;
+}
+
+select {
+    background: #141422;
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 0.88rem;
+}
+
+.status {
+    font-size: 0.82rem;
+    color: #94a3b8;
+    text-align: center;
+}
